@@ -915,3 +915,497 @@
     }
 
 }
+
+/* ======================================================
+   HEAT–WAIT–SEARCH (HWS) SECTION
+====================================================== */
+
+.hws-section {
+    background: #f7f9fc;
+}
+
+.hws-figure-card {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e5ebf5;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.06);
+}
+
+.hws-figure-heading {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.hws-figure-heading h3 {
+    color: #124ba8;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.hws-figure-heading p {
+    color: #6c757d;
+    margin-bottom: 0;
+    line-height: 1.7;
+}
+
+.hws-figure-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.hws-figure-caption {
+    margin-top: 18px;
+    padding-top: 15px;
+    border-top: 1px solid #e8edf5;
+    color: #687588;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    text-align: center;
+}
+
+.hws-stage-card {
+    height: 100%;
+    padding: 28px 24px;
+    background: #ffffff;
+    border: 1px solid #e5ebf5;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.045);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.hws-stage-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(18, 75, 168, 0.10);
+}
+
+.hws-stage-number {
+    color: #164fa8;
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.hws-stage-card h3 {
+    color: #124ba8;
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.hws-stage-card p {
+    color: #687588;
+    font-size: 0.95rem;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+
+    .hws-figure-card {
+        padding: 16px;
+        border-radius: 14px;
+    }
+
+    .hws-figure-heading h3 {
+        font-size: 1.2rem;
+    }
+
+    .hws-stage-card {
+        padding: 22px;
+    }
+
+}
+
+
+/* ======================================================
+   NAIL PENETRATION TESTING SECTION
+====================================================== */
+
+.nail-test-section {
+    background: #f7f9fc;
+}
+
+/* Figure Cards */
+
+.nail-test-figure-card,
+.nail-post-test-card {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e5ebf5;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.06);
+}
+
+/* Figure Heading */
+
+.nail-test-figure-heading {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.nail-figure-label {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 5px 13px;
+    border-radius: 20px;
+    background: #eaf2ff;
+    color: #124ba8;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.nail-test-figure-heading h3 {
+    color: #124ba8;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.nail-test-figure-heading p {
+    color: #6c757d;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* Temperature-Time Figure */
+
+.nail-test-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+/* Post-Test Photograph */
+
+.nail-post-test-card {
+    max-width: 900px;
+}
+
+.nail-post-test-image {
+    display: block;
+    width: 100%;
+    max-height: 600px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+/* Figure Captions */
+
+.nail-test-caption {
+    margin-top: 18px;
+    padding-top: 15px;
+    border-top: 1px solid #e8edf5;
+    color: #687588;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* Experimental Stages */
+
+.nail-test-info-card {
+    height: 100%;
+    padding: 28px 24px;
+    background: #ffffff;
+    border: 1px solid #e5ebf5;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.045);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.nail-test-info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(18, 75, 168, 0.10);
+}
+
+.nail-test-number {
+    display: block;
+    color: #164fa8;
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.nail-test-info-card h3 {
+    color: #124ba8;
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.nail-test-info-card p {
+    color: #687588;
+    font-size: 0.95rem;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* Experimental Parameters */
+
+.nail-test-parameters {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e5ebf5;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+}
+
+.nail-test-parameters h3 {
+    color: #124ba8;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.nail-test-parameters span {
+    display: block;
+    color: #6c757d;
+    font-size: 0.85rem;
+    margin-bottom: 5px;
+}
+
+.nail-test-parameters strong {
+    color: #27364b;
+    font-size: 1rem;
+}
+
+/* Mobile Responsiveness */
+
+@media (max-width: 768px) {
+
+    .nail-test-figure-card,
+    .nail-post-test-card {
+        padding: 16px;
+        border-radius: 14px;
+    }
+
+    .nail-test-figure-heading h3 {
+        font-size: 1.2rem;
+    }
+
+    .nail-test-info-card {
+        padding: 22px;
+    }
+
+    .nail-test-parameters {
+        padding: 20px;
+    }
+
+    .nail-post-test-image {
+        max-height: 450px;
+    }
+
+}
+
+
+/* ======================================================
+   NAIL PENETRATION TESTING SECTION
+====================================================== */
+
+.nail-test-section {
+    background: #f7f9fc;
+}
+
+/* Figure Cards */
+
+.nail-test-figure-card,
+.nail-post-test-card {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e5ebf5;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.06);
+}
+
+/* Figure Heading */
+
+.nail-test-figure-heading {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.nail-figure-label {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 5px 13px;
+    border-radius: 20px;
+    background: #eaf2ff;
+    color: #124ba8;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.nail-test-figure-heading h3 {
+    color: #124ba8;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.nail-test-figure-heading p {
+    color: #6c757d;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* Temperature-Time Figure */
+
+.nail-test-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+/* Post-Test Photograph */
+
+.nail-post-test-card {
+    max-width: 900px;
+}
+
+.nail-post-test-image {
+    display: block;
+    width: 100%;
+    max-height: 600px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+/* Figure Captions */
+
+.nail-test-caption {
+    margin-top: 18px;
+    padding-top: 15px;
+    border-top: 1px solid #e8edf5;
+    color: #687588;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* Experimental Stages */
+
+.nail-test-info-card {
+    height: 100%;
+    padding: 28px 24px;
+    background: #ffffff;
+    border: 1px solid #e5ebf5;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.045);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.nail-test-info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(18, 75, 168, 0.10);
+}
+
+.nail-test-number {
+    display: block;
+    color: #164fa8;
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.nail-test-info-card h3 {
+    color: #124ba8;
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.nail-test-info-card p {
+    color: #687588;
+    font-size: 0.95rem;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* Experimental Parameters */
+
+.nail-test-parameters {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e5ebf5;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+}
+
+.nail-test-parameters h3 {
+    color: #124ba8;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.nail-test-parameters span {
+    display: block;
+    color: #6c757d;
+    font-size: 0.85rem;
+    margin-bottom: 5px;
+}
+
+.nail-test-parameters strong {
+    color: #27364b;
+    font-size: 1rem;
+}
+
+/* Mobile Responsiveness */
+
+@media (max-width: 768px) {
+
+    .nail-test-figure-card,
+    .nail-post-test-card {
+        padding: 16px;
+        border-radius: 14px;
+    }
+
+    .nail-test-figure-heading h3 {
+        font-size: 1.2rem;
+    }
+
+    .nail-test-info-card {
+        padding: 22px;
+    }
+
+    .nail-test-parameters {
+        padding: 20px;
+    }
+
+    .nail-post-test-image {
+        max-height: 450px;
+    }
+
+}
