@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Indo-Danish Workshop 2026 | Vijay Kumar Chauhan</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="../../assets/css/style.css">
+
+    <style>
+        .workshop-header {
+            background: linear-gradient(120deg, #123c83, #2456a5);
+            color: white;
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+        .workshop-header h1 {
+            font-weight: 750;
+            margin-bottom: 15px;
+        }
+
+        .workshop-header p {
+            max-width: 800px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        .workshop-details {
+            background: white;
+            border-radius: 18px;
+            padding: 24px;
+            margin-top: -25px;
+            position: relative;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.07);
+        }
+
+        .photo-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            height: 100%;
+            box-shadow: 0 5px 22px rgba(0,0,0,0.07);
+            transition: transform 0.3s ease;
+        }
+
+        .photo-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .photo-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+            cursor: pointer;
+        }
+
+        .photo-caption {
+            padding: 18px;
+        }
+
+        .photo-caption h5 {
+            color: #16438b;
+            font-weight: 700;
+        }
+
+        .photo-caption p {
+            color: #687586;
+            font-size: 0.93rem;
+            margin-bottom: 0;
+        }
+
+        .poster-card img {
+            height: 430px;
+            object-fit: contain;
+            background: #f2f4f8;
+        }
+
+        .back-button {
+            border-radius: 30px;
+            padding: 11px 24px;
+            font-weight: 600;
+        }
+
+        .section-heading {
+            color: #16438b;
+            font-weight: 750;
+            margin-bottom: 25px;
+        }
+
+        @media (max-width: 576px) {
+            .photo-card img {
+                height: 240px;
+            }
+
+            .poster-card img {
+                height: 320px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div id="navbar-pages"></div>
+
+
+<!-- HEADER -->
+
+<section class="workshop-header">
+    <div class="container">
+
+        <span class="badge bg-light text-primary mb-3 p-2">
+            INTERNATIONAL WORKSHOP · 2026
+        </span>
+
+        <h1>Indo–Danish Research Alliance Workshop</h1>
+
+        <p>
+            Batteries and Power-to-X (P2X) Technologies
+        </p>
+
+        <p class="mt-3">
+            Kalimpong, West Bengal, India |
+            22–24 November 2026
+        </p>
+
+    </div>
+</section>
+
+
+<!-- WORKSHOP DETAILS -->
+
+<div class="container">
+
+    <div class="workshop-details">
+
+        <h4 class="fw-bold text-primary">
+            Poster Presentation
+        </h4>
+
+        <p class="mb-2">
+            <strong>
+                Chemistry-Dependent Heat Generation in Lithium-Ion
+                Batteries: Experimental Characterization and
+                Data-Driven Prediction
+            </strong>
+        </p>
+
+        <p class="text-secondary mb-0">
+            Presented research on experimental heat-generation
+            characterization of LFP, NMC and LCO lithium-ion cells,
+            along with machine-learning-based heat-generation
+            prediction.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- PHOTO GALLERY -->
+
+<section class="py-5">
+    <div class="container">
+
+        <h2 class="section-heading text-center">
+            Workshop Photo Gallery
+        </h2>
+
+        <div class="row g-4">
+
+            <!-- POSTER PRESENTATION -->
+
+            <div class="col-lg-6">
+                <div class="photo-card poster-card">
+
+                    <img src="../../assets/images/conferences/indodanish2026/poster-presentation.jpg"
+                         alt="Poster presentation at Indo-Danish Research Alliance Workshop"
+                         loading="lazy"
+                         data-bs-toggle="modal"
+                         data-bs-target="#photoModal"
+                         onclick="showPhoto(this)">
+
+                    <div class="photo-caption">
+                        <h5>Research Poster Presentation</h5>
+                        
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- WORKSHOP BANNER -->
+
+            <div class="col-lg-6">
+                <div class="photo-card">
+
+                    <img src="../../assets/images/conferences/indodanish2026/workshop-banner.jpg"
+                         alt="Indo-Danish workshop banner"
+                         loading="lazy"
+                         data-bs-toggle="modal"
+                         data-bs-target="#photoModal"
+                         onclick="showPhoto(this)">
+
+                    <div class="photo-caption">
+                        <h5>Event Banner</h5>
+                        
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- GROUP PHOTO -->
+
+            <div class="col-lg-6">
+                <div class="photo-card">
+
+                    <img src="../../assets/images/conferences/indodanish2026/group-photo.jpg"
+                         alt="Photograph with a workshop participant in Kalimpong"
+                         loading="lazy"
+                         data-bs-toggle="modal"
+                         data-bs-target="#photoModal"
+                         onclick="showPhoto(this)">
+
+                    <div class="photo-caption">
+                        <h5>Memories from the Workshop</h5>
+                        <p>
+                            A memorable moment with fellow participants
+                            during the workshop.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- KALIMPONG VIEW -->
+
+            <div class="col-lg-6">
+                <div class="photo-card">
+
+                    <img src="../../assets/images/conferences/indodanish2026/kalimpong-view.jpg"
+                         alt="Kalimpong mountain scenery"
+                         loading="lazy"
+                         data-bs-toggle="modal"
+                         data-bs-target="#photoModal"
+                         onclick="showPhoto(this)">
+
+                    <div class="photo-caption">
+                        <h5>Exploring Kalimpong</h5>
+                        <p>
+                            Enjoying the scenic mountain surroundings
+                            during the workshop visit.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- MOUNTAIN VIEW -->
+
+            <div class="col-lg-6">
+                <div class="photo-card">
+
+                    <img src="../../assets/images/conferences/indodanish2026/mountain-view.jpg"
+                         alt="Mountain landscape in Kalimpong"
+                         loading="lazy"
+                         data-bs-toggle="modal"
+                         data-bs-target="#photoModal"
+                         onclick="showPhoto(this)">
+
+                    <div class="photo-caption">
+                        <h5>Mountain Views of Kalimpong</h5>
+                        <p>
+                            The beautiful Himalayan landscape surrounding
+                            the workshop destination.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- BACK BUTTON -->
+
+        <div class="text-center mt-5">
+            <a href="conference-gallery.html"
+               class="btn btn-primary back-button">
+
+                <i class="bi bi-arrow-left"></i>
+                Back to Conference Gallery
+
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- IMAGE MODAL -->
+
+<div class="modal fade" id="photoModal" tabindex="-1">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content bg-dark">
+
+            <div class="modal-header border-0">
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal">
+                </button>
+            </div>
+
+            <div class="modal-body text-center">
+                <img id="modalPhoto"
+                     src=""
+                     alt="Expanded workshop photograph"
+                     class="img-fluid rounded"
+                     style="max-height:80vh;">
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<div id="footer"></div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../assets/js/include.js"></script>
+
+<script>
+    function showPhoto(image) {
+        document.getElementById("modalPhoto").src = image.src;
+        document.getElementById("modalPhoto").alt = image.alt;
+    }
+</script>
+
+</body>
+</html>

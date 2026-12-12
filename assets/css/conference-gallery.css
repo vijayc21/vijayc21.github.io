@@ -686,3 +686,228 @@ font-size:2rem;
 }
 
 }
+
+
+/* =========================================
+   Conference Gallery - Natural Image Display
+========================================= */
+
+.workshop-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    align-items: start;
+}
+
+.workshop-gallery .gallery-card {
+    height: auto;
+    overflow: hidden;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 8px 28px rgba(20, 45, 85, 0.09);
+}
+
+.workshop-gallery .gallery-image {
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    background: #f3f5f9;
+}
+
+.workshop-gallery .gallery-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 650px;
+    object-fit: contain;
+    object-position: center;
+    margin: 0 auto;
+}
+
+.workshop-gallery .gallery-card-content {
+    padding: 22px;
+}
+
+.workshop-gallery .gallery-card-content h3 {
+    color: #173f82;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.workshop-gallery .gallery-card-content p {
+    color: #657386;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+    .workshop-gallery {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .workshop-gallery .gallery-image img {
+        max-height: 550px;
+    }
+}
+
+
+/* =========================================
+   Portrait-style Conference Gallery
+========================================= */
+
+.workshop-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 26px;
+    align-items: start;
+}
+
+.workshop-gallery .gallery-card {
+    height: auto;
+    overflow: hidden;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(20, 45, 85, 0.09);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.workshop-gallery .gallery-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(20, 45, 85, 0.14);
+}
+
+/* Portrait image frame */
+.workshop-gallery .gallery-image {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: #f1f3f7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.workshop-gallery .gallery-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+}
+
+/* Text below image */
+.workshop-gallery .gallery-card-content {
+    padding: 20px;
+}
+
+.workshop-gallery .gallery-card-content h3 {
+    color: #173f82;
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.workshop-gallery .gallery-card-content p {
+    color: #657386;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .workshop-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+    .workshop-gallery {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .workshop-gallery .gallery-card-content {
+        padding: 17px;
+    }
+}
+
+
+/* =========================================
+   Conference Gallery - Uniform Photo Grid
+========================================= */
+
+.workshop-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    align-items: start;
+}
+
+.workshop-gallery .gallery-card {
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.workshop-gallery .gallery-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.13);
+}
+
+/* Uniform image dimensions */
+.workshop-gallery .gallery-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background: #f1f3f7;
+}
+
+.workshop-gallery .gallery-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* Optional caption */
+.workshop-gallery .gallery-card-content {
+    padding: 16px;
+}
+
+.workshop-gallery .gallery-card-content h3 {
+    color: #173f82;
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.workshop-gallery .gallery-card-content p {
+    color: #657386;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .workshop-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+    .workshop-gallery {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+}
+
+
